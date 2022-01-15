@@ -1,0 +1,1 @@
+Here I will describe how to connect the 40-pin chessboard connector to the Lolin D32
