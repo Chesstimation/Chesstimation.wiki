@@ -1,4 +1,4 @@
-I propose to press the 40-pin plug onto the rainbow ribbon cable to following way:
+I propose to press the 40-pin plug onto the rainbow ribbon cable the following way:
 
 ![](https://github.com/Chesstimation/OpenMephisto/blob/main/images/40-pin-to-lolind32.jpg)
 
