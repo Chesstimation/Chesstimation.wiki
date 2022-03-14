@@ -75,5 +75,12 @@
     <th>NO</th>
     <th>-</th>
   </tr>
+  <tr>
+    <th>Lucas Chess R 1.30d</th>
+    <th>YES</th>
+    <th>YES</th>
+    <th>?</th>
+    <th>Working with Grahams DLL for Millennium</th>
+  </tr>
 </table>
 
