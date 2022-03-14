@@ -1,3 +1,5 @@
+![](https://github.com/Chesstimation/OpenMephisto/blob/main/images/settings-screen.jpg)
+
 On the top left of the settings screen you can choose between two different emulations:
 1. Millennium/Chesslink
 2. Certabo
