@@ -1,4 +1,4 @@
-<h1>iOS</h1>
+<h2>iOS</h2>
 
 <table>
   <tr>
@@ -23,7 +23,7 @@
    </tr>
 </table>
 
-<h1>Android</h1>
+<h2>Android</h2>
 
 <table>
   <tr>
@@ -57,3 +57,23 @@
     <th>-</th>
    </tr>
 </table>
+
+<h2>Windows 10</h2>
+
+<table>
+  <tr>
+    <th>App</th>
+    <th>USB</th>
+    <th>Bluetooth (Classic)</th>
+    <th>Bluetooth Low Energy (BLE)</th>
+    <th>Remarks</th>
+  </tr>
+  <tr>
+    <th>Certabo 4.1 BT</th>
+    <th>YES</th>
+    <th>YES</th>
+    <th>NO</th>
+    <th>-</th>
+  </tr>
+</table>
+
