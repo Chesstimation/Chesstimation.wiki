@@ -1,5 +1,6 @@
 <h2>iOS</h2>
 
+<b>Set "Emulation" to "Millennium/Chesslink" and "Connection" to "BLE"!</b>
 <table>
   <tr>
     <th>App</th>
@@ -25,6 +26,7 @@
 
 <h2>Android</h2>
 
+<b>Set "Emulation" to "Millennium/Chesslink" and "Connection" to "BLE"!</b>
 <table>
   <tr>
     <th>App</th>
