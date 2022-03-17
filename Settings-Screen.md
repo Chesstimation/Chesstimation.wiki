@@ -2,7 +2,7 @@
 
 On the top left of the settings screen you can choose between two different emulations:
 1. Millennium/Chesslink
-2. Certabo
+2. Certabo (w Queens puts the additional queens on the board to calibrate the software)
 
 On the bottom left you can choose the connection out of 3 different types:
 1. USB
