@@ -94,14 +94,14 @@
     <th>YES</th>
     <th>NO</th>
     <th>?</th>
-    <th>Working with Grahams DLL for Millennium</th>
+    <th>Working with Grahams DLL for Millennium. Version 2.5.2 of Graham's DLL for Millennium seems to work better.</th>
   </tr>
   <tr>
     <th>CB-Emu and Arena</th>
     <th>YES</th>
     <th>NO</th>
     <th>?</th>
-    <th>Working with Grahams DLL for Millennium</th>
+    <th>Working with Grahams DLL for Millennium. Version 2.5.2 of Graham's DLL for Millennium seems to work better.</th>
   </tr>
 </table>
 
