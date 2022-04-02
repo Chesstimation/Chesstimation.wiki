@@ -80,7 +80,7 @@
     <th>YES</th>
     <th>YES</th>
     <th>NO</th>
-    <th>the latest versions don't work for me. Version 0.5.0.0 works for me.</th>
+    <th>the latest versions don't work for me. Version 0.5.9.0 works for me.</th>
   </tr>
   <tr>
     <th>Certabo 4.1 BT</th>
