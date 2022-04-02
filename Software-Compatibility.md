@@ -36,7 +36,7 @@
    <tr>
     <th>Chess.com</th>
     <th>NO</th>
-    <th>Connectionn to board cannot be established</th>
+    <th>Connection to board cannot be established</th>
    </tr>
    <tr>
     <th>Chess Dojo</th>
@@ -76,6 +76,13 @@
     <th>Remarks</th>
   </tr>
   <tr>
+    <th>BearChess</th>
+    <th>YES</th>
+    <th>YES</th>
+    <th>NO</th>
+    <th>the latest versions don't work for me. Version 0.5.0.0 work for me.</th>
+  </tr>
+  <tr>
     <th>Certabo 4.1 BT</th>
     <th>YES</th>
     <th>YES</th>
@@ -85,14 +92,14 @@
   <tr>
     <th>Lucas Chess R 1.30d</th>
     <th>YES</th>
-    <th>YES</th>
+    <th>NO</th>
     <th>?</th>
     <th>Working with Grahams DLL for Millennium</th>
   </tr>
   <tr>
     <th>CB-Emu and Arena</th>
     <th>YES</th>
-    <th>YES</th>
+    <th>NO</th>
     <th>?</th>
     <th>Working with Grahams DLL for Millennium</th>
   </tr>
