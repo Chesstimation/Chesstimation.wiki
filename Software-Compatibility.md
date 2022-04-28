@@ -105,3 +105,5 @@
   </tr>
 </table>
 
+**To get the USB-connection to the module working, a [USB driver](https://github.com/Chesstimation/OpenMephisto/wiki/USB-Driver) is required**
+
