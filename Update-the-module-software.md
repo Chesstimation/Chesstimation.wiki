@@ -2,6 +2,7 @@
 
 * Software to flash the firmware to the module:
 [ESP-Flasher](https://github.com/Jason2866/ESP_Flasher/releases) (select the appropriate version for your computer)
+* Installed USB Driver for CH340 chip (see [USB-Driver](https://github.com/Chesstimation/OpenMephisto/wiki/USB-Driver))
 * USB Cable to connect the module to your computer
 
 # Process
