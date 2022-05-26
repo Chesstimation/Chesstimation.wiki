@@ -1,4 +1,4 @@
-# Editing How to connect the chessboard 40 pin connector to the Lolin D32
+# How to connect the chessboard 40 pin connector to the Lolin D32
 
 I propose to press the 40-pin plug onto the rainbow ribbon cable starting with the brown cable to the left:
 
