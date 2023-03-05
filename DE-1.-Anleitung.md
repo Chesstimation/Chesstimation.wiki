@@ -22,14 +22,14 @@ Bei Spielunterbrechungen von mehr als 1 Tag sollte man das Modul komplett aussch
 
 Bitte erst in den Standby schalten, bevor man das Modul mit dem Schiebeschalter ausschaltet. Somit wird gewährleistet, dass die Einstellungen gespeichert werden.
 
-## Starting a new game
+## Ein neues Spiel starten
 
-To start a new game, place all pieces onto the correct squares, then check if the displayed position on the module's display in correct. If not, go into the **Settings** screen and press **New Game**, then press **Back**.
+Um ein neues Spiel zu beginnen, platzieren Sie alle Figuren auf den richtigen Feldern und überprüfen Sie dann, ob die angezeigte Position auf dem Display des Moduls korrekt ist. Wenn nicht, gehen Sie zum Bildschirm **Settings** und drücken Sie **New Game** und dann **Back**.
 
-# Main Screen
+# Hauptbildschirm
 
-On the main screen you see the chessboard to the left.
-On the top right you see the battery status and below the "Chesstimation" text you see a Bluetooth symbol when Bluetooth or Bluetooth LE is used or a USB symbol when the USB connection is used.
+Auf dem Hauptbildschirm sehen Sie das Schachbrett auf der linken Seite.
+Oben rechts sehen Sie den Batteriestatus und unter dem Text "Chesstimation" sehen Sie ein Bluetooth-Symbol, wenn Bluetooth oder Bluetooth LE verwendet wird, oder ein USB-Symbol, wenn die USB-Verbindung verwendet wird.
 
 ![](https://github.com/Chesstimation/OpenMephisto/blob/main/images/main-screen.jpg)
 
