@@ -2,25 +2,25 @@
 
 ## Das Modul im Schachbrett installieren
 
-**Before you use the Chesstimation Module you need to remove all other modules from your board (with the exception of blank modules). Also any external power supply or optional internal board batteries need to be removed!**
+**Bevor das Chesstimation-Modul in einem Modular / Exclusive oder München Brett eingeschoben wird, müssen alle anderen Module (außer Leermodule) entfernt werden! Auch eine externe Stromversorgung oder interne Batterien müssen entfernt werden.**  
 
-The Chesstimation Module brings its own power supply! It will run in all kinds of different boards, Modular, Exclusive, München. If the board is using an internal voltage of 5V or 6V or even any other voltage does not matter! **Just don't use an external power supply!**
+Das Chesstimation-Modul bringt eine eigene Stromversorgung über einen LiPo-Akku bzw. über den USB-C Anschluss mit. Dabei ist es egal, mit welches Spannung das Original-Brett betrieben wird. **Auf keinen Fall jedoch eine externe Stromversorgung anschließen!**
 
-Before installing the Chesstimation Module into the board, it is recommended to switch it off completely (move small slide switch at the bottom side of the module to the left/away from the USB-C connector), then insert the module.
+Bevor das Modul eingeschoben wird, sollte man es mit dem kleinen Schiebeschalter an der Unterseite ausschalten (nach links / vom USB-C Anschluss weg ist AUS).
 
-## Switching off and on
+## Ein- und Ausschalten
 
-### Switch off to standby
+### Ausschalten in den Standby
 
-The usual procedure to switch off the module is to go into the **Settings** screen and then pressing **Switch Off**. This will also save and apply all changes in the settings and also save the position of the pieces on the board.
+Um das Modul auszuschalten sollte man folgendermaßen vorgehen: In die **Settings** gehen, dann auf **Switch Off**. Dadurch werden auch alle Einstellungen und die Stelung auf dem Brett gespeichert.
 
-You can then simply switch on the module again by tapping somewhere onto the screen.
+Einschalten kann man das Board dann wieder durch ein einfaches Tippen auf den Touchscreen.
 
 ### Switch off completely
 
-To save battery power (e.g. when not using the module for >3 days), it is recommended to switch off the module completely using the small slide switch located at the bottom side of the module. The switch position to the left/away from the USB connector means **OFF** while to the right/towards the USB connector means **ON**. **ON** is also required if you want to charge the battery while a USB cable is connected.
+Bei Spielunterbrechungen von mehr als 1 Tag sollte man das Modul komplett ausschalten, um Akku zu sparen. Dazu schiebt man den kleinen Schiebeschalter an der Unterseite des Moduls nach links / vom USB-C Anschluss weg. Das ist **AUS**. Nach rechts / zum USB-C Anschluss hin ist **AN**. **AN** muss auch gewählt werden, um den eingebauten Akku des Moduls über USB zu laden.
 
-Please switch off to standby first and then use the slide switch to ensure that your settings and position are saved.
+Bitte erst in den Standby schalten, bevor man das Modul mit dem Schiebeschalter ausschaltet. Somit wird gewährleistet, dass die Einstellungen gespeichert werden.
 
 ## Starting a new game
 
