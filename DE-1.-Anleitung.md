@@ -2,9 +2,9 @@
 
 ## Das Modul im Schachbrett installieren
 
-**Bevor das Chesstimation-Modul in einem Modular / Exclusive oder München Brett eingeschoben wird, müssen alle anderen Module (außer Leermodule) entfernt werden! Auch eine externe Stromversorgung oder interne Batterien müssen entfernt werden.**  
+**Bevor das Chesstimation-Modul in einem Modular, Exclusive oder München Brett eingeschoben wird, müssen alle anderen Module (außer Leermodule) entfernt werden! Auch eine externe Stromversorgung und eventuell vorhandene interne Batterien müssen entfernt werden.**  
 
-Das Chesstimation-Modul bringt eine eigene Stromversorgung über einen LiPo-Akku bzw. über den USB-C Anschluss mit. Dabei ist es egal, mit welches Spannung das Original-Brett betrieben wird. **Auf keinen Fall jedoch eine externe Stromversorgung anschließen!**
+Das Chesstimation-Modul bringt eine eigene Stromversorgung über einen LiPo-Akku bzw. über den USB-C Anschluss mit. Daher ist es egal, mit welcher Spannung das Original-Brett betrieben wird. Das Modul funktioniert sowohl in 5V als auch in 6V Brettern. **Auf keinen Fall jedoch eine externe Stromversorgung anschließen!**
 
 Bevor das Modul eingeschoben wird, sollte man es mit dem kleinen Schiebeschalter an der Unterseite ausschalten (nach links / vom USB-C Anschluss weg ist AUS).
 
@@ -12,11 +12,11 @@ Bevor das Modul eingeschoben wird, sollte man es mit dem kleinen Schiebeschalter
 
 ### Ausschalten in den Standby
 
-Um das Modul auszuschalten sollte man folgendermaßen vorgehen: In die **Settings** gehen, dann auf **Switch Off**. Dadurch werden auch alle Einstellungen und die Stelung auf dem Brett gespeichert.
+Um das Modul auszuschalten sollte man folgendermaßen vorgehen: In die **Settings** gehen, dann auf **Switch Off**. Dadurch werden auch alle Einstellungen und die Stellung auf dem Brett gespeichert.
 
 Einschalten kann man das Board dann wieder durch ein einfaches Tippen auf den Touchscreen.
 
-### Switch off completely
+### Komplettes Ausschalten
 
 Bei Spielunterbrechungen von mehr als 1 Tag sollte man das Modul komplett ausschalten, um Akku zu sparen. Dazu schiebt man den kleinen Schiebeschalter an der Unterseite des Moduls nach links / vom USB-C Anschluss weg. Das ist **AUS**. Nach rechts / zum USB-C Anschluss hin ist **AN**. **AN** muss auch gewählt werden, um den eingebauten Akku des Moduls über USB zu laden.
 
