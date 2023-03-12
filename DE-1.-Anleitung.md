@@ -33,23 +33,26 @@ Oben rechts sehen Sie den Batteriestatus und unter dem Text "Chesstimation" sehe
 
 ![](https://github.com/Chesstimation/OpenMephisto/blob/main/images/main-screen.jpg)
 
-When you remove a piece from the board, you will see one character for each removed piece in the right section of the display. All pieces are represented here with their FEN character (Uppercase=White, Lowercase=Black, P=Pawn, R=Rook, N=Knight, B=Bishop, K=King, Q=Queen).
+Wenn man eine Figur vom Brett nimmt, erscheint für jede Figur ein Buchstabe im rechten Teil des Bildschirms. Diese Buchstaben entsprechen der FEN-Notation. (Großbuchstabe=Weiß, Kleinbuchstabe=Schwarz, P=Bauer(Pawn), R=Turm(Rook), N=Springer(Knight), B=Läufer(Bishop), K=König, Q=Dame(Queen))
 
-When putting back a piece to the board, always the last character displayed to the right will be used as piece.
+Wenn dann eine Figur zurück auf das Brett gestellt wird, entspricht diese Figur der letzten in der Buchstabenreihe stehenden Figur.
 
-With this in mind, you will be soon able to fix even complicate position errors (e.g. after you accidentally hit away a larger amount of pieces from your board) and be able to continue your game! 
+Wenn man daran denkt, kann man mit ein wenig Übung auch durcheinander gekommene Stellungen wieder korrigieren. (Selbst wenn man aus Versehen das ganze Brett umgeworfen hat, kann man so die Figuren wieder in der richtigen Reihenfolge aufstellen.) 
 
-# Settings Screen
+# Settings Bildschirm
 
 ![](https://github.com/Chesstimation/OpenMephisto/blob/main/images/settings-screen.jpg)
 
-On the top left of the settings screen you can choose between two different emulations:
-1. Millennium/Chesslink
-2. Certabo (w Queens puts the additional queens on the board to calibrate the software)
+Durch Drücken auf **Settings** auf dem Hauptbildschirm, kommt man in das Settings Menü.
 
-On the bottom left you can choose the connection out of 3 different types:
+Oben links im Settings Menü kann man zwischen zwei verschiedenen Schachbrett-Emulationen wählen:
+
+1. Millennium/Chesslink
+2. Certabo (w Queens stellt die beiden zusätzlichen Kalibrierdamen auf das Schachbrett)
+
+Unten links kann man wählen, wie das Modul mit dem Computer / Smartphone kommuniziert:
 1. USB
-2. BT (=Bluetooth classic)
+2. BT (=klassisches Bluetooth)
 3. BLE (Bluetooth Low Energy)
 
 When changing the connection type, you must "Switch Off" and then switch on the module again by touching it to apply this change.
