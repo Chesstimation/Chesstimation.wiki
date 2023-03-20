@@ -154,24 +154,24 @@ The battery charge indicator in the display is not very much precise, but until 
   </tr>
   <tr>
     <th>Certabo 4.1 BT</th>
-    <th>YES</th>
-    <th>YES</th>
-    <th>NO</th>
-    <th>-</th>
+    <th>JA</th>
+    <th>JA</th>
+    <th>NEIN</th>
+    <th>Unter den Programmeinstellungen muss man einen Parameter hinzufügen: Rechtklick auf das Icon, "Eigenschaften" und dann bei Ziel am Ende "--port-not-strict" hinzufügen, in etwa so: "C:\Program Files (x86)\Certabo_4.1_BT_64bit\main.exe" --port-not-strict</th>
   </tr>
   <tr>
-    <th>Lucas Chess R 1.30d</th>
-    <th>YES</th>
-    <th>NO</th>
+    <th>Lucas Chess R 2.06b</th>
+    <th>JA</th>
+    <th>JA</th>
     <th>?</th>
-    <th>Working with Grahams DLL for Millennium. Version 2.5.2 of Graham's DLL for Millennium seems to work better.</th>
+    <th>Funktioniert bei mir über USB und Bluetooth Classic mit Grahams Certabo DLL (Version 3.6.3). Mit der aktuellen DLL für Millennium (Version 4.8.4) funktioniert es nur über USB, nicht mit Bluetooth.</th>
   </tr>
   <tr>
     <th>CB-Emu and Arena</th>
-    <th>YES</th>
-    <th>NO</th>
+    <th>JA</th>
+    <th>JA</th>
     <th>?</th>
-    <th>Working with Grahams DLL for Millennium. Version 2.5.2 of Graham's DLL for Millennium seems to work better.</th>
+    <th>Funktioniert bei mir über USB und Bluetooth Classic mit Grahams Certabo DLL (Version 3.6.3). Mit der aktuellen DLL für Millennium (Version 4.8.4) funktioniert es nur über USB, nicht mit Bluetooth.</th>
   </tr>
 </table>
 
