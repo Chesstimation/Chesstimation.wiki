@@ -177,18 +177,18 @@ The battery charge indicator in the display is not very much precise, but until 
 
 **To get the USB-connection to the module working, a [USB driver](https://github.com/Chesstimation/OpenMephisto/wiki/USB-Driver) is required**
 
-# Updating the Firmware
+# Die Firmware aktualisieren
 
-## Prerequisites
+## Voraussetzungen
 
-* Software to flash the firmware to the module:
-[ESP-Flasher](https://github.com/Jason2866/ESP_Flasher/releases) (select the appropriate version for your computer)
-* Installed USB Driver for CH340 chip (see [USB-Driver](https://github.com/Chesstimation/OpenMephisto/wiki/USB-Driver))
-* USB Cable to connect the module to your computer
+* Software zum Laden der Firmware auf das Modul:
+[ESP-Flasher](https://github.com/Jason2866/ESP_Flasher/releases) (die entsprechende Version für deinen Computer auswählen)
+* ein USB Treiber für den CH340 Chip muss installiert sein (siehe [USB-Driver](https://github.com/Chesstimation/OpenMephisto/wiki/USB-Driver))
+* ein USB-Kabel um das Modul mit dem Computer zu verbinden
 
-## Process
-* connect the module to your computer using the USB cable. (It is recommended to remove the module from your Mephisto board before flashing the module.)
-* Start the ESP-Flasher software
-* under "Serial port" you should see the port to which the Chesstimation module is connected. Select this serial port.
-* Then under "Firmware" you need to locate the appropriate firmware for the module, e.g. "20220306-OpenMephisto-LolinD32-PicoTFT.bin"
-* finally click "Flash ESP" and the process to update the software is started. This will take approx. 1 minute.
+## Vorgehensweise
+* Verbinde das Modul mit dem Computer über ein USB-Kabel. (Am besten das Modul vor dem Flashen aus dem Schachbrett herausziehen.)
+* Die ESP-Flasher Software starten.
+* Unter "Serial port" muss der Port ausgewählt werden über den das Modul mit dem USB-Anschluss verbunden ist.
+* Dann unter "Firmware" die entsprechende bin-Datei mit der aktuellen Firmware auswählen, z.B. "20230320-chesstimation141.bin"
+* Schließlich "Flash ESP" klicken und der Prozess startet. Dies dauert etwa eine Minute. Den Prozess auf keinen Fall unterbrechen.
