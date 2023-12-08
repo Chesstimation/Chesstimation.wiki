@@ -55,18 +55,20 @@ Unten links kann man wählen, wie das Modul mit dem Computer / Smartphone kommun
 2. BT (=klassisches Bluetooth)
 3. BLE (Bluetooth Low Energy)
 
-When changing the connection type, you must "Switch Off" and then switch on the module again by touching it to apply this change.
-The BLE connection type is required if you want to connect with an iPhone or Android phone.
+Wenn man die "Kommunikation" ändert, muss man einmal "Ausschalten" und dann das Modul über eine Berührung wieder einschalten, damit diese Einstellung übernommen wird.
+Die Einstellung BLE wird benötigt, um mit der Millennium Emulation mit einem iPhone oder Android Handy zu verbinden.
+Die BLE-Einstellung ist für die Certabo-Emulation nicht verfügbar.
 
-# Charging the internal battery
+# Aufladen des internen Akkus
 
-To charge the internal battery you should use a 5V power supply and a cable which has a USB-C connector on the module's side. The slide switch needs to be in the **ON** position. Switching off to standby will reduce the needed charging time. 
+Um den internen Akku des Moduls aufzuladen, soll bitte nur ein einfaches 5V USB-Netzteil verwendet werden. (Ein 3 Watt Netzteil reicht aus. Bitte keine Netzteile verwenden, auf denen höhere Spannungen als 5V aufgedruckt sind!)
+Zum Laden muss man das Netzteil mit der USB-Buchse am Modul verbinden und den Einschalter des Moduls in Richtung USB-Buchse/Rechts schieben.
 
-A full charge needs approx. 4 hours. The fully charged battery will last at least 7 hours playing with full brightness. 
+Das vollständige Laden des Moduls dauert ca. 4 Stunden. Damit kann man dann ca. 6-7 Stunden spielen.
 
-The battery charge indicator in the display is not very much precise, but until the display is showing obvious artefacts, it is still safe to play. While playing you could also safely connect the USB cable to charge the module.
+Die Ladestandsanzeige des Moduls ist nicht sehr genau, man sollte das Modul vor einem längeren Spiel also zur Sicherheit aufladen. AUch während des Spiels kann nachträglich das Netzteil zum Laden angeschlossen werden. Ein Überladen ist nicht möglich.
 
-# Software Compatibility
+# Software Kompatibilität
 
 <h2>iOS</h2>
 
