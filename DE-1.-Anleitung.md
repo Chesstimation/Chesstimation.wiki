@@ -82,7 +82,7 @@ Die Ladestandsanzeige des Moduls ist nicht sehr genau, man sollte das Modul vor 
    <tr>
     <th>ChessLink</th>
     <th>Nein</th>
-    <th>LEDs are very delayed, which makes this app very much useless in combination with the module</th>
+    <th>Die LEDs leuchten nur sehr verzögert auf, was die App in Kombination mit dem Modul nutzlos macht.</th>
    </tr>
    <tr>
     <th>Hiarcs</th>
@@ -98,41 +98,41 @@ Die Ladestandsanzeige des Moduls ist nicht sehr genau, man sollte das Modul vor 
 
 <h2>Android</h2>
 
-<b>Set "Emulation" to "Millennium/Chesslink" and "Connection" to "BLE"!</b>
+<b>Bitte "Emulation" auf "Millennium/Chesslink" und "Connection" auf "BLE" einstellen!</b>
 <table>
   <tr>
     <th>App</th>
-    <th>Working?</th>
-    <th>Remarks</th>
+    <th>Funktioniert?</th>
+    <th>Bemerkungen</th>
   </tr>
    <tr>
     <th>Chess.com</th>
-    <th>NO</th>
-    <th>Connection to board cannot be established</th>
+    <th>Nein</th>
+    <th>Es kann keine Verbindung zum Board hergestellt werden.</th>
    </tr>
    <tr>
     <th>Chess Dojo</th>
-    <th>YES</th>
+    <th>Ja</th>
     <th>-</th>
    </tr>
    <tr>
     <th>Chess for Android</th>
-    <th>YES</th>
+    <th>Ja</th>
     <th>-</th>
    </tr>
    <tr>
     <th>ChessLink</th>
-    <th>NO</th>
-    <th>LEDs are very delayed, which makes this app very much useless in combination with the module</th>
+    <th>Nein</th>
+    <th>Die LEDs leuchten nur sehr verzögert auf, was die App in Kombination mit dem Modul nutzlos macht.</th>
    </tr>
    <tr>
     <th>Chess PGN Master</th>
-    <th>YES</th>
+    <th>Ja</th>
     <th>-</th>
    </tr>
   <tr>
     <th>White Pawn</th>
-    <th>YES</th>
+    <th>Ja</th>
     <th>-</th>
    </tr>
 </table>
@@ -145,14 +145,14 @@ Die Ladestandsanzeige des Moduls ist nicht sehr genau, man sollte das Modul vor 
     <th>USB</th>
     <th>Bluetooth (Classic)</th>
     <th>Bluetooth Low Energy (BLE)</th>
-    <th>Remarks</th>
+    <th>Bemerkungen</th>
   </tr>
   <tr>
     <th>BearChess</th>
-    <th>YES</th>
-    <th>YES</th>
-    <th>NO</th>
-    <th>the latest versions don't work for me. Version 0.5.9.0 works for me.</th>
+    <th>JA</th>
+    <th>JA</th>
+    <th>NEIN</th>
+    <th>Die neuesten Versionen von BearChess wurden von Lars extra für das Chesstimation-Modul angepasst.</th>
   </tr>
   <tr>
     <th>Certabo 4.1 BT</th>
