@@ -72,26 +72,26 @@ Die Ladestandsanzeige des Moduls ist nicht sehr genau, man sollte das Modul vor 
 
 <h2>iOS</h2>
 
-<b>Set "Emulation" to "Millennium/Chesslink" and "Connection" to "BLE"!</b>
+<b>Bitte "Emulation" auf "Millennium/Chesslink" und "Connection" auf "BLE" einstellen!</b>
 <table>
   <tr>
     <th>App</th>
-    <th>Working?</th>
-    <th>Remarks</th>
+    <th>Funktioniert?</th>
+    <th>Bemerkungen</th>
   </tr>
    <tr>
     <th>ChessLink</th>
-    <th>NO</th>
+    <th>Nein</th>
     <th>LEDs are very delayed, which makes this app very much useless in combination with the module</th>
    </tr>
    <tr>
     <th>Hiarcs</th>
-    <th>YES</th>
+    <th>Ja</th>
     <th>-</th>
    </tr>
   <tr>
     <th>White Pawn</th>
-    <th>YES</th>
+    <th>Ja</th>
     <th>-</th>
    </tr>
 </table>
